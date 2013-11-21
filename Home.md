@@ -1,4 +1,4 @@
 > [Home]()
 
 This Wiki is the collaboration place for TEAM Engine and test developers.
-* About [TEAM Engine](About)
+* About [TEAM Engine](wiki/About)
