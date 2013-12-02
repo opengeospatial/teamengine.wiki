@@ -10,5 +10,5 @@ Process:
 * Developers agree that the test is ready for a release. Monday meetings
 * The test is released in the beta web site
 * The fix is verified with reference implementation
-* The fix is verfied with submitter
+* The fix is verified with submitter
 * If all is good, test is move into production
