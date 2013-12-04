@@ -29,7 +29,7 @@
 2. Possible decisions by Manager
  - Approved it - tag issue: (**status: queued**) 
  - If urgent tag it as (**URGENT**)
- - If not approved - tag issue: (** status: not approved**)
+ - If not approved - tag issue: (**status: not approved**)
 
 
 
