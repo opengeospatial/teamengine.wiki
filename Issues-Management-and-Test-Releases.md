@@ -35,6 +35,7 @@
 1. Developer gets notified
 2. Developer starts working on it - (**status: in Progress**)
 3. Developer is done working on the fix - (**status: fixed**)
+ - commit fix to trunk
  - link to the commit
  - provide additional comments
  - provide details about how the fix was verified locally (running a reference implemenation, creating a units test, etc..)
@@ -43,7 +44,13 @@
 ### TAG: status: fixed
 1. One to many fixes exist for a test
 2. Test is prepared for a new release
--[] check revision number
+ - check revision number in the config file
+ - update web/relnotes
+ - tag trunk (e.g. r13)
+ - udpate config file (r+1)
+
+
+
 
 
 
