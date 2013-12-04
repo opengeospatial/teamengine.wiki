@@ -53,7 +53,7 @@
  - udpate config file (e.g. r+1)
 2. Create an issue in the issue tracker (e.g. Release WFS 2.0 r13 beta)
  - tag issue as (**type: release**)
- - annotated in the description the tasks related to the release.( e.g. #8)
+ - annotated in the description the tasks related to the release.([see example](https://github.com/opengeospatial/teamengine/issues/8))
 3. Release test in beta - tag issue as (**release-status: released**)
 4. Check the status of tasks of the release (e.g. verification with RI, etc..)
 5. If release is successful prepare release for production
