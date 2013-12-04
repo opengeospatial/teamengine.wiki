@@ -68,7 +68,9 @@
  - New issues are submitted or the status of affected issues are changed to (**status: needs-review**) 
  - Tag release as **release-status: failed**
  - STOP here
-7. For every issue in the release change status: **status: closed and verified**
+7. For every issue in the release:
+ - change status: **status: verified**
+ - close it
 8. Tag release as **release-status: ok**
 9. Close release
 
