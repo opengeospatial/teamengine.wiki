@@ -3,6 +3,10 @@
 2. Issue is reviewed by manager
  - Assigned to developer
  - Check that it has a specification tag (**spec=xx**)
+ - Change status to (**status: needs-review**) 
+
+### TAG: status: needs-review
+
 3. Issue is reviewed by developer
  - Review ATS and Spec
  - Review code
@@ -27,22 +31,24 @@
 ### TAG: status: reviewed-needs-fix
 1. Manager reviews comments and time
 2. Possible decisions by Manager
- - Approved it - tag issue: (**status: queued**) 
+ - Approved it - tag issue: (**status: approved-in-queue**) 
  - If urgent tag it as (**URGENT**)
- - If not approved - tag issue: (**status: not approved**)
+ - If not approved - tag issue: (**status: not-approved**)
 
-### TAG: status: queued
+### TAG: status: approved-in-queue
 1. Developer gets notified
-2. Developer starts working on it - (**status: in Progress**)
-3. Developer is done working on the fix - (**status: fixed**)
+2. Developer starts working on it - tag issue: (**status: in-progress**)
+
+### TAG: status: in-progress
+1. Developer is done working on the fix 
  - commit fix to trunk
- - link to the commit
- - provide additional comments
+ - provide comments in the issue tracker linking to the commit
  - provide details about how the fix was verified locally (running a reference implementation, creating a units test, etc..)
  - update time tag (e.g. **time: 0-3**)
+ - tag issue (**status: comitted**)
 
-### TAG: status: fixed
-1. One to many fixes exist for a test
+### TAG: status: comitted
+1. One to many committed (fixes) exist for a test
 2. Test is prepared for a new release - see next
 
 ### Release a new version of the test in the beta TE
@@ -53,18 +59,27 @@
  - udpate config file (e.g. r+1)
 2. Create an issue in the issue tracker (e.g. Release WFS 2.0 r13 beta)
  - tag issue as (**type: release**)
- - annotated in the description the tasks related to the release.([see example](https://github.com/opengeospatial/teamengine/issues/8))
+ - annotated in the description the issues that are part of the release
+ - annotated in the description the tasks related to the release, ([for example](https://github.com/opengeospatial/teamengine/issues/8)).
 3. Release test in beta - tag issue as (**release-status: released**)
 4. Check the status of tasks of the release (e.g. verification with RI, etc..)
 5. If release is successful prepare release for production
-6. Tag release as **release-status: ok**
-7. Close release.
-8. For every issue in the release change status: **status: closed and verified**
+6. If release is not sucessful 
+ - New issues are submitted or the status of affected issues are changed to (**status: needs-review**) 
+ - Tag release as **release-status: failed**
+ - STOP here
+7. For every issue in the release change status: **status: closed and verified**
+8. Tag release as **release-status: ok**
+9. Close release
 
 ### Release a new version of the test in the production TE
 1. Create an issue in the issue tracker (e.g. Release WFS 2.0 r13 production)
+ - tag issue as (**type: release**)
+ - annotated in the description the issues that are part of the release
+ - annotated in the description the tasks related to the release, ([for example](https://github.com/opengeospatial/teamengine/issues/8)). - _TODO: need to create another template_
 
- 
+### TAG: status: verified
+Means that the issue was verified by Reference implementation and submitters, while the test was deployed in TE beta.
 
 
 
