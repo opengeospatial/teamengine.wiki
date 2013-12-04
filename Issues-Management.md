@@ -14,7 +14,7 @@
   - Tag issue (**status: reviewed-discussion**)  
  - It requires fixing the test: Tag issue: (**status: reviewed-needs-fix**) 
 
-TAG: **status: reviewed-discussion**
+### TAG: **status: reviewed-discussion**
 1. Wait for submitter response of satisfaction
  - Continue discussion 
  - Review once per week if submitter have not responded
@@ -22,7 +22,7 @@ TAG: **status: reviewed-discussion**
  - After 1 month no response - tag issue (**resolution: not-a-bug**) 
 2. Close issue
 
-TAG: (**status: reviewed-needs-fix**) 
+### TAG: (**status: reviewed-needs-fix**) 
 
 
 
