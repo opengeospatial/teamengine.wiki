@@ -64,7 +64,6 @@
 ### Release a new version of the test in the production TE
 1. Create an issue in the issue tracker (e.g. Release WFS 2.0 r13 production)
 
--[ ] 1
  
 
 
