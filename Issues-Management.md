@@ -22,7 +22,7 @@
  - After 1 month no response - tag issue (**resolution: not-a-bug**) 
 2. Close issue
 
-### TAG: (**status: reviewed-needs-fix**) 
+### TAG: **status: reviewed-needs-fix**
 
 
 
