@@ -7,14 +7,16 @@
  - Review ATS and Spec
  - Review code
  - Provide comment in the issue tracker
-4. Decision ?
+4. Possible decisions de developer:
  - It requires more discussion: Tag issue (**status: reviewed-discussion**) 
  - It requires a fix by the submitter: 
   - Propose fix to the submitter
   - Tag issue (**status: reviewed-discussion**)  
- - It requires fixing the test: Tag issue: (**status: reviewed-needs-fix**) 
+ - It requires fixing the test: 
+  - Tag issue: (**status: reviewed-needs-fix**) 
+  - Tag estimated time to fix issue (e.g. **time: 0-3**)
 
-### TAG: **status: reviewed-discussion**
+### TAG: status: reviewed-discussion
 1. Wait for submitter response of satisfaction
  - Continue discussion 
  - Review once per week if submitter have not responded
@@ -22,7 +24,13 @@
  - After 1 month no response - tag issue (**resolution: not-a-bug**) 
 2. Close issue
 
-### TAG: **status: reviewed-needs-fix**
+### TAG: status: reviewed-needs-fix
+1. Manager reviews comments and time
+2. Possible decisions by Manager
+ - Approved it - tag issue: (**status: queued**) 
+ - If urgent tag it as (**URGENT**)
+ - If not approved - tag issue: (** status: not approved**)
+
 
 
 
