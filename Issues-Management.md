@@ -43,7 +43,7 @@
 ### TAG: status: fixed
 1. One to many fixes exist for a test
 2. Test is prepared for a new release
-- [ ] check revision number
+-[ ] check revision number
 
 
 
