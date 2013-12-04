@@ -70,9 +70,9 @@
  - STOP here
 7. For every issue in the release:
  - change status: **status: verified**
- - close it
+ - **CLOSE** it
 8. Tag release as **release-status: ok**
-9. Close release
+9. **CLOSE** release
 
 ### Release a new version of the test in the production TE
 1. Create an issue in the issue tracker (e.g. Release WFS 2.0 r13 production)
