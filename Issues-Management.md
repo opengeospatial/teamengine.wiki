@@ -31,6 +31,19 @@
  - If urgent tag it as (**URGENT**)
  - If not approved - tag issue: (**status: not approved**)
 
+### TAG: status: queued
+1. Developer gets notified
+2. Developer starts working on it - (**status: in Progress**)
+3. Developer is done working on the fix - (**status: fixed**)
+ - link to the commit
+ - provide additional comments
+ - provide details about how the fix was verified locally (running a reference implemenation, creating a units test, etc..)
+ - update time tag (e.g. **time: 0-3**)
+
+### TAG: status: fixed
+1. One to many fixes exist for a test
+2. Test is prepared for a new release
+- [ ] check revision number
 
 
 
