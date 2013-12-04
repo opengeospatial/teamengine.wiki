@@ -59,8 +59,8 @@
  - udpate config file (e.g. r+1)
 2. Create an issue in the issue tracker (e.g. Release WFS 2.0 r13 beta)
  - tag issue as (**type: release**)
- - annotated in the description the issues that are part of the release
- - annotated in the description the tasks related to the release, ([for example](https://github.com/opengeospatial/teamengine/issues/8)).
+ - annotate in the description the issues that are part of the release
+ - annotate in the description the tasks related to the release, ([for example](https://github.com/opengeospatial/teamengine/issues/8)).
 3. Release test in beta - tag issue as (**release-status: released**)
 4. Check the status of tasks of the release (e.g. verification with RI, etc..)
 5. If release is successful prepare release for production
@@ -77,8 +77,14 @@
 ### Release a new version of the test in the production TE
 1. Create an issue in the issue tracker (e.g. Release WFS 2.0 r13 production)
  - tag issue as (**type: release**)
- - annotated in the description the issues that are part of the release
- - annotated in the description the tasks related to the release, ([for example](https://github.com/opengeospatial/teamengine/issues/8)). - _TODO: need to create another template_
+ - annotate in the description the issues that are part of the release
+ - annotate in the description the tasks related to the release, ([for example]
+(https://github.com/opengeospatial/teamengine/issues/8)). - _TODO: need to create another template_
+ - Assign to milestone
+2. Release Test in Production
+ - Update milestone
+3. **CLOSE** release
+
 
 ### TAG: status: verified
 Means that the issue was verified by Reference implementation and submitters, while the test was deployed in TE beta.
