@@ -12,15 +12,20 @@
  - Review code
  - Provide comment in the issue tracker
 4. Possible decisions de developer:
- - It requires more discussion: Tag issue (**status: reviewed-discussion**) 
-    - With the CITE Forum
-    - or with SWG
- - It requires a fix by the submitter: 
+ - It requires help from the SWG: 
+    - Respond to the issue saying that he/she will communicate with SWG becuase he/she is unsure about what to do
+    - Tag issue (**status: reviewed-need-help-swg**) 
+ - It requires a fix of the implementation by the submitter: 
     - Propose fix to the submitter
     - Tag issue (**status: reviewed-discussion**)  
  - It requires fixing the test: 
     - Tag issue: (**status: reviewed-needs-fix**) 
     - Tag estimated time to fix issue (e.g. **time: 0-3**)
+
+### TAG: status: reviewed-need-help-swg
+1. Communicate with SWG
+2. Bring conclusion to CITE-Forum 
+3. Tag issue (**status: reviewed-discussion**)  
 
 ### TAG: status: reviewed-discussion
 1. Wait for submitter response of satisfaction
@@ -29,6 +34,7 @@
  - If submitter is satisfied - tag issue (**resolution: not-a-bug**) 
  - After 1 month no response - tag issue (**resolution: not-a-bug**) 
 2. Close issue
+
 
 ### TAG: status: reviewed-needs-fix
 1. Manager reviews comments and time
