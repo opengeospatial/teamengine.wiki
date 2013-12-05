@@ -16,11 +16,11 @@
     - With the CITE Forum
     - or with SWG
  - It requires a fix by the submitter: 
-  - Propose fix to the submitter
-  - Tag issue (**status: reviewed-discussion**)  
+    - Propose fix to the submitter
+    - Tag issue (**status: reviewed-discussion**)  
  - It requires fixing the test: 
-  - Tag issue: (**status: reviewed-needs-fix**) 
-  - Tag estimated time to fix issue (e.g. **time: 0-3**)
+    - Tag issue: (**status: reviewed-needs-fix**) 
+    - Tag estimated time to fix issue (e.g. **time: 0-3**)
 
 ### TAG: status: reviewed-discussion
 1. Wait for submitter response of satisfaction
