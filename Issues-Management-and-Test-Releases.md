@@ -13,8 +13,8 @@
  - Provide comment in the issue tracker
 4. Possible decisions de developer:
  - It requires more discussion: Tag issue (**status: reviewed-discussion**) 
-  - With the CITE Forum
-  - or with SWG
+   - With the CITE Forum
+   - or with SWG
  - It requires a fix by the submitter: 
   - Propose fix to the submitter
   - Tag issue (**status: reviewed-discussion**)  
