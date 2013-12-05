@@ -14,10 +14,10 @@
 4. Possible decisions de developer:
  - It requires help from the SWG: 
     - Respond to the issue saying that he/she will communicate with SWG becuase he/she is unsure about what to do
-    - Tag issue (**status: reviewed-need-help-swg**) 
+    - Tag issue (**status: reviewed-needs-help-swg**) 
  - It requires a fix of the implementation by the submitter: 
     - Propose fix to the submitter
-    - Tag issue (**status: reviewed-discussion**)  
+    - Tag issue (**status: reviewed-answered**)  
  - It requires fixing the test: 
     - Tag issue: (**status: reviewed-needs-fix**) 
     - Tag estimated time to fix issue (e.g. **time: 0-3**)
@@ -53,9 +53,9 @@
  - provide comments in the issue tracker linking to the commit
  - provide details about how the fix was verified locally (running a reference implementation, creating a units test, etc..)
  - update time tag (e.g. **time: 0-3**)
- - tag issue (**status: comitted**)
+ - tag issue (**status: committed**)
 
-### TAG: status: comitted
+### TAG: status: committed
 1. One to many committed (fixes) exist for a test
 2. Test is prepared for a new release - see next
 
