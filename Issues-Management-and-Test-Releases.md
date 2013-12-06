@@ -63,8 +63,9 @@
 1. Prepare the release in the code
  - check revision number in the config file
  - update web/relnotes
+    - annotated the fix number and summary of the fix (one sentence)
  - tag trunk (e.g. r13)
- - udpate config file (e.g. r+1)
+ - udpate config file in trunk (e.g. r+1)
 2. Create an issue in the issue tracker (e.g. Release WFS 2.0 r13 beta)
  - tag issue as (**type: release**)
  - annotate in the description the issues that are part of the release
