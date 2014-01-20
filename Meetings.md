@@ -3,6 +3,7 @@
 Agenda:
 * GitHub
 * New Releases for [te2](http://cite.opengeospatial.org/te2/) 
+* Issue
 
 ## 2014-01-13
 
