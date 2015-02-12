@@ -1,1 +1,1 @@
-#Reporting will be the major change in TEAM Engine 5.0, to allow users to understand better the errors and possible fixes they are requiring to do to their implementations.
+Reporting will be the major change in TEAM Engine 5.0, to allow users to understand better the errors and possible fixes they are requiring to do to their implementations.
