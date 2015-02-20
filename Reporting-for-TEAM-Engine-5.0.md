@@ -31,7 +31,7 @@ The major steps to be done in coding perspective :
 
 2. Then write a code snippet in service provider which take input as an XML (final result) and transform the result in form of HTML using xslt stylesheet we create an html file in user log directory.
 
-![](https://lh5.googleusercontent.com/rgaj3cX4fDmpcmRG7onl2iDLVbZxyIL3aRfxoo2zakfuB_xI4nVMEpURyzHkrhz52S_KesrorB0=w1293-h563)
+For diagram click  [here](https://drive.google.com/open?id=0B_vsQNE4PnEiQWprbWdNLTdyTUE&authuser=0)
 
 From the above diagram steps can be listed as:
 
@@ -44,5 +44,4 @@ From the above diagram steps can be listed as:
 By this approach we get following advantage:
 
 ●	When we ran the TestNgest via REST API at that time result comes in the form of XML so if we pass that XML result to new snippet which written in service provider part it converts it into an html.
-
 
