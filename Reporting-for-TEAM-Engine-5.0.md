@@ -1,4 +1,4 @@
-# A solution for improving reporting in TEAM ENGINE
+## A solution for improving reporting in TEAM ENGINE
 Reporting is expected to be one the major changes in TEAM Engine 5.0. Improving the reporting will allow users to better understand the errors and possible fixes.
 
 ### Objectives:
