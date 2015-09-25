@@ -1,6 +1,4 @@
-# Architectural enhancements for TEAMengine v5
-
-This proposal suggests an architecture refactoring and the adoption of a standard test reporting language.
+This enhancement proposal suggests an architecture refactoring and the adoption of a standard test reporting language.
 
 ## A. Separate report presentation from test execution
 
