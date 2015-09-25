@@ -1,0 +1,26 @@
+# Architectural enhancements for TEAMengine v5
+
+This proposal suggests an architecture refactoring and the adoption of a standard test reporting language.
+
+## A. Separate report presentation from test execution
+
+Split the current web application into two components: 
+
+- a "Validator" web app that creates and presents human-readable reports (e.g. HTML5, PDF) to end users
+- a "Test Execution Service" (TES) that provides a RESTful API for invoking (and managing) test suites
+
+The validator would use the TES, of course, but other software agents (including mobile clients) could do the same.
+
+## B. Adopt a standard report language
+
+I recommend adopting the W3C Evaluation and Report Language (EARL) 1.0 Schema, an RDF vocabulary for describing test results:
+
+- Evaluation and Report Language (EARL) 1.0 Schema: 
+<http://www.w3.org/TR/EARL10-Schema/>
+
+- Developer Guide for Evaluation and Report Language (EARL) 1.0: 
+<http://www.w3.org/TR/EARL10-Guide/>
+
+The existing working draft hasn't been updated in a while, but it looks like the Evaluation and Repair Tools Working Group (ERT WG) is seeking to [renew its charter](http://www.w3.org/WAI/ER/charter5). Note that advancing EARL to Recommendation status is one of its goals. The OGC could be an early adopter ;-)
+
+Most test runners have their own custom result formats (usually based on XML), so it would be necessary to transform these to EARL test results (RDF/XML syntax). For example, using TestNG one could implement a custom listener or reporter to do this. The Validator front-end would then take these raw test results and produce something easy on the eyes for human readers :-)
