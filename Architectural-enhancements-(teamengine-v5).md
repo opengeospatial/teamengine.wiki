@@ -9,6 +9,9 @@ Split the current web application into two components:
 
 The validator would use the TES, of course, but other software agents (including mobile clients) could do the same.
 
+[[images/tes-components.png]]
+
+
 ## B. Adopt a standard report language
 
 I recommend adopting the W3C Evaluation and Report Language (EARL) 1.0 Schema, an RDF vocabulary for describing test results:
