@@ -16,11 +16,8 @@ The validator would use the TES, of course, but other software agents (including
 
 I recommend adopting the W3C Evaluation and Report Language (EARL) 1.0 Schema, an RDF vocabulary for describing test results:
 
-- Evaluation and Report Language (EARL) 1.0 Schema: 
-<http://www.w3.org/TR/EARL10-Schema/>
-
-- Developer Guide for Evaluation and Report Language (EARL) 1.0: 
-<http://www.w3.org/TR/EARL10-Guide/>
+- [Evaluation and Report Language (EARL) 1.0 Schema](http://www.w3.org/TR/EARL10-Schema/)
+- [Developer Guide for Evaluation and Report Language (EARL) 1.0](http://www.w3.org/TR/EARL10-Guide/)
 
 The existing working draft hasn't been updated in a while, but it looks like the Evaluation and Repair Tools Working Group (ERT WG) is seeking to [renew its charter](http://www.w3.org/WAI/ER/charter5). Note that advancing EARL to Recommendation status is one of its goals. The OGC could be an early adopter ;-)
 
