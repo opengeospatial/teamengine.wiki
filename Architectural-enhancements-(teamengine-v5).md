@@ -12,7 +12,7 @@ The validator would use the TES, of course, but other software agents (including
 [[images/tes-components.png]]
 
 
-## B. Adopt a standard report language
+## B. Adopt a standard test results language
 
 I recommend adopting the W3C Evaluation and Report Language (EARL) 1.0 Schema, an RDF vocabulary for describing test results:
 
