@@ -4,7 +4,9 @@ This enhancement proposal suggests an architecture refactoring and the adoption 
 
 Split the current web application into two components: 
 
-- a "Validator" web app that creates and presents human-readable reports (e.g. HTML5, PDF) to end users
+- a "Validator" web app that 
+  - creates and presents human-readable reports (e.g. HTML5, PDF) to end users
+  - manages test sessions
 - a "Test Execution Service" (TES) that provides a RESTful API for invoking (and managing) test suites
 
 The validator would use the TES, of course, but other software agents (including mobile clients) could do the same.
