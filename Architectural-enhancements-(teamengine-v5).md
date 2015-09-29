@@ -15,6 +15,8 @@ Split the current web application into two components:
 
 The reporter application would be a client of the TES, of course, but other software agents (including mobile clients) could do the same. The following table shows the types of resources exposed by the TES at the indicated endpoints.
 
+__TES endpoints__
+
 |  Path  |  Resource  |  Method(s)  |
 |--------|------------|-------------|
 | / | Service description | GET |
