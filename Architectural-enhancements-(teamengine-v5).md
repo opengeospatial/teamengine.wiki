@@ -20,9 +20,9 @@ __TES endpoints__
 |  Path  |  Resource  |  Method(s)  |
 |--------|------------|-------------|
 | / | Service description | GET |
-| /suites | List of available test suites | GET |
-| /suites/{ets-code}/{ets-version} | Test suite description | GET |
-| /suites/{ets-code}/{ets-version}/run | Test run results | GET, POST |
+| /ets | List of available test suites | GET |
+| /ets/{ets-code}/{ets-version} | Test suite description | GET |
+| /ets/{ets-code}/{ets-version}/run | Test run results | GET, POST |
 
 
 ## B. Adopt a standard test results language
