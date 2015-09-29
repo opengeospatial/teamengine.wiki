@@ -4,11 +4,11 @@ This enhancement proposal suggests an architecture refactoring and the adoption 
 
 Split the current web application into two components: 
 - a Manager that
- - manages makes call to a Test execution Service 
+ - manages makes call to a Test Execution Service 
  - manages the users logs (database)
  - invokes a reporter service 
 - a "Reporter service"  that 
-  - parses the EARL report and creates and presents human-readable reports (e.g. HTML5, PDF) to end users or XML/RDF to clines
+  - parses the EARL report and creates and presents human-readable reports (e.g. HTML5, PDF) to end users or XML/RDF to clients
 - a "Test Execution Service" (TES) that provides a RESTful API for invoking (and managing) test suites
 
 The validator would use the TES, of course, but other software agents (including mobile clients) could do the same.
