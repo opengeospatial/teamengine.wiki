@@ -26,3 +26,22 @@ I recommend adopting the W3C Evaluation and Report Language (EARL) 1.0 Schema, a
 The existing working draft hasn't been updated in a while, but it looks like the Evaluation and Repair Tools Working Group (ERT WG) is seeking to [renew its charter](http://www.w3.org/WAI/ER/charter5). Note that advancing EARL to Recommendation status is one of its goals. The OGC could be an early adopter ;-)
 
 Most test runners have their own custom result formats (usually based on XML), so it would be necessary to transform these to EARL test results (RDF/XML syntax). For example, using TestNG one could implement a custom listener or reporter to do this. The Validator front-end would then take these raw test results and produce something easy on the eyes for human readers :-)
+
+The essential structure of the response message from the TES is shown below, where the enclosed entity is an RDF/XML representation of the test results.
+
+```
+HTTP/1.1 200 OK
+Content-Type: application/rdf+xml
+Content-Length: NNNNN
+
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:earl="http://www.w3.org/ns/earl#"
+         xmlns:http="http://www.w3.org/2011/http#
+         xmlns:ptr="http://www.w3.org/2009/pointers#"      
+         xmlns:dct="http://purl.org/dc/terms/">
+
+    <!-- EARL statements -->
+
+</rd:RDF>
+```
