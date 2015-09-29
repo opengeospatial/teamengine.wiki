@@ -7,13 +7,20 @@ Split the current web application into two components:
  - manages makes call to a Test Execution Service 
  - manages the users logs (database)
  - invokes a reporter service 
-- a "Reporter service"  that 
+- a "Reporter app"  that 
   - parses the EARL report and creates and presents human-readable reports (e.g. HTML5, PDF) to end users or XML/RDF to clients
 - a "Test Execution Service" (TES) that provides a RESTful API for invoking (and managing) test suites
 
-The validator would use the TES, of course, but other software agents (including mobile clients) could do the same.
-
 [[images/tes-components.png]]
+
+The reporter application would be a client of the TES, of course, but other software agents (including mobile clients) could do the same. The following table shows the types of resources exposed by the TES at the indicated endpoints.
+
+|  Path  |  Resource  |  Method(s)  |
+|--------|------------|-------------|
+| / | Service description | GET |
+| /suites | List of available test suites | GET |
+| /suites/{ets-code}/{ets-version} | Test suite description | GET |
+| /suites/{ets-code}/{ets-version}/run | Test run results | GET, POST |
 
 
 ## B. Adopt a standard test results language
