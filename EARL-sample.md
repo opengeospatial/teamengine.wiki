@@ -1,1 +1,1 @@
-# Sample EARL report
+# Sample EARL results
