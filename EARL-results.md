@@ -65,6 +65,11 @@
 </rdf:RDF>
 ```
 
+## Notes
+- conformance classes are denoted by `earl:TestRequirement` statements.
+- each `earl:TestCase` is linked to (dc:isPartOf) the TestRequirement to which it belongs.
+- the earl:Software class is a kind of assertor.
+
 ## References
 - [Evaluation and Report Language (EARL) 1.0 Schema](http://www.w3.org/TR/EARL10-Schema/) (W3C Working Draft)
 - [HTTP Vocabulary in RDF 1.0](http://www.w3.org/TR/HTTP-in-RDF10/) (W3C Working Draft)
