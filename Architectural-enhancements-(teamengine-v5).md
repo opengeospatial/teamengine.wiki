@@ -54,3 +54,5 @@ Content-Length: NNNNN
 
 </rd:RDF>
 ```
+
+See [sample EARL results](EARL-results).
