@@ -66,7 +66,7 @@
 ```
 
 ## Notes
-- conformance classes are denoted by `earl:TestRequirement` statements.
+- conformance classes/levels are denoted by `earl:TestRequirement` statements.
 - each `earl:TestCase` is linked to (dc:isPartOf) the TestRequirement to which it belongs.
 - the earl:Software class is a kind of assertor.
 
