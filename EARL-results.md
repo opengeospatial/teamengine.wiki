@@ -1,4 +1,7 @@
 # Sample EARL results
+
+The listing shown below uses the [RDF/XML syntax](http://www.w3.org/TR/rdf-syntax-grammar/).
+
 ```xml
 <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
          xmlns:earl="http://www.w3.org/ns/earl#" 
