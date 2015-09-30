@@ -1,19 +1,18 @@
 This enhancement proposal suggests an architecture refactoring and the adoption of a standard test reporting language.
 
-## A. Separate report presentation from test execution
+## Separate report presentation from test execution
 
 Split the current web application into two components: 
-- a Manager that
- - manages makes call to a Test Execution Service 
- - manages the users logs (database)
- - invokes a reporter service 
-- a "Reporter app"  that 
-  - parses the EARL report and creates and presents human-readable reports (e.g. HTML5, PDF) to end users or XML/RDF to clients
-- a "Test Execution Service" (TES) that provides a RESTful API for invoking (and managing) test suites
+- a __Testing Facility__ that:
+  - uses the Test Execution Service 
+  - manages user test sessions (in a database rather than filesystem?)
+  - parses the EARL results and generates human-readable reports (e.g. HTML5, PDF) to end users
+
+- a __Test Execution Service__ (TES) that provides a RESTful API for invoking (and managing) test suites
 
 [[images/tes-components.png]]
 
-The reporter application would be a client of the TES, of course, but other software agents (including mobile clients) could do the same. The following table shows the types of resources exposed by the TES at the indicated endpoints.
+The testing facility would be a client of the TES, of course, but other software agents (including mobile clients) could do the same. The following table shows the types of resources exposed by the TES at the indicated endpoints.
 
 __TES endpoints__
 
@@ -25,7 +24,7 @@ __TES endpoints__
 | /ets/{ets-code}/{ets-version}/run | Test run results | GET, POST |
 
 
-## B. Adopt a standard test results language
+## Adopt a standard test results language
 
 I recommend adopting the W3C Evaluation and Report Language (EARL) 1.0 Schema, an RDF vocabulary for describing test results:
 
@@ -56,3 +55,9 @@ Content-Length: NNNNN
 ```
 
 See [sample EARL results](EARL-results).
+
+## Implementation notes
+
+- Implement a `CTLExecutor` (use extension mechanism)
+- Transform CTL results to EARL results
+- Generate HTML5 report from EARL results (RDF/XML)
