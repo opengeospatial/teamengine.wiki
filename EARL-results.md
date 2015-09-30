@@ -72,7 +72,7 @@ The listing shown below uses the [RDF/XML syntax](http://www.w3.org/TR/rdf-synta
 - conformance classes/levels are denoted by `earl:TestRequirement` statements.
 - the earl:Software class is a kind of [assertor](http://www.w3.org/TR/EARL10-Schema/#Assertor).
 - each `earl:TestCase` is linked to (dc:isPartOf) the TestRequirement to which it belongs.
-- include request and response messages for failing tests
+- include request/response message content for failing tests
 
 
 ## References
