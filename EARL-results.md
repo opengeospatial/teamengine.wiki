@@ -81,3 +81,4 @@ The listing shown below uses the [RDF/XML syntax](http://www.w3.org/TR/rdf-synta
 - [Pointer Methods in RDF 1.0](http://www.w3.org/TR/Pointers-in-RDF10/) (W3C Working Draft)
 - [Representing Content in RDF 1.0](http://www.w3.org/TR/Content-in-RDF10/) (W3C Working Draft)
 - [DCMI Metadata Terms](http://dublincore.org/documents/dcmi-terms/)
+- [Conversion fron EARL to HTML](https://code.google.com/r/chengfei164-rdfextras/source/browse/contrib/earl2xhtml.xsl)
