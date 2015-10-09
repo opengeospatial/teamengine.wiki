@@ -91,4 +91,4 @@ For example, Level 2 contains Level 1 (i.e. `L3 {dc:hasPart} L2 {dc:hasPart} L1`
 - [Pointer Methods in RDF 1.0](http://www.w3.org/TR/Pointers-in-RDF10/) (W3C Working Draft)
 - [Representing Content in RDF 1.0](http://www.w3.org/TR/Content-in-RDF10/) (W3C Working Draft)
 - [DCMI Metadata Terms](http://dublincore.org/documents/dcmi-terms/)
-- [Conversion fron EARL to HTML](https://code.google.com/r/chengfei164-rdfextras/source/browse/contrib/earl2xhtml.xsl)
+- [Conversion fron EARL to HTML](https://code.google.com/r/chengfei164-rdfextras/source/browse/contrib/earl2xhtml.xsl) (__Note:__ This is based on a [very old EARL 0.95 draft](http://www.w3.org/2001/03/earl/) from 2001)
