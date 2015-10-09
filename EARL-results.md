@@ -9,11 +9,15 @@ The listing shown below uses the [RDF/XML syntax](http://www.w3.org/TR/rdf-synta
          xmlns:ptr="http://www.w3.org/2009/pointers#" 
          xmlns:dc="http://purl.org/dc/terms/">
 
-  <earl:Software rdf:about="http://tes.example.org/">
+  <earl:Assertor rdf:about="http://tes.example.org/">
     <dc:title xml:lang="en">TES</dc:title>
-    <dc:description xml:lang="en">A test execution service that runs conformance test suites.
-    </dc:description>
-  </earl:Software>
+    <dc:description xml:lang="en">A test execution service that runs conformance test suites.</dc:description>
+  </earl:Assertor>
+
+  <earl:TestSubject rdf:about="https://developers.google.com/kml/documentation/KML_Samples.kml">
+    <dc:title xml:lang="en">KML Samples</dc:title>
+    <dc:description xml:lang="en">Examples intended to support the KML tutorial.</dc:description>
+  </earl:TestSubject>
 
   <earl:TestRequirement rdf:about="http://www.opengis.net/spec/KML/2.3/conf/level-1">
     <dc:title xml:lang="en">KML 2.3 - Conformance Level 1</dc:title>
@@ -36,8 +40,7 @@ The listing shown below uses the [RDF/XML syntax](http://www.w3.org/TR/rdf-synta
     <earl:result>
       <earl:TestResult rdf:ID="result-atc-101">
         <earl:outcome rdf:resource="http://www.w3.org/ns/earl#fail"/>
-        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
-          >2015-09-29T11:50:00Z</dc:date>
+        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2015-09-29T11:50:00Z</dc:date>
         <dc:title xml:lang="en">XML Schema validation errors found: 2</dc:title>
         <dc:description xml:lang="en" rdf:parseType="Literal">
           <ul xmlns="http://www.w3.org/1999/xhtml">
