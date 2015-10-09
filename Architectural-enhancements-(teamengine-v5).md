@@ -60,6 +60,6 @@ See [sample EARL results](EARL-results).
 
 - Implement a `CTLExecutor` (use extension mechanism)
 - Transform CTL results to EARL results
-- Implement a custom TestNG listener (based on [TestListenerAdapter](http://testng.org/javadocs/org/testng/TestListenerAdapter.html)) to create EARL results
+- Implement a custom TestNG listener (based on [TestListenerAdapter](http://testng.org/javadocs/org/testng/TestListenerAdapter.html)) to create EARL results; use [Apache Jena](https://jena.apache.org/)
 - Generate HTML5 report from EARL results (RDF/XML)
 - upgrade to JAX-RS 2.0
