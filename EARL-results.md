@@ -21,10 +21,15 @@ The listing shown below uses the [RDF/XML syntax](http://www.w3.org/TR/rdf-synta
 
   <earl:TestRequirement rdf:about="http://www.opengis.net/spec/KML/2.3/conf/level-1">
     <dc:title xml:lang="en">KML 2.3 - Conformance Level 1</dc:title>
-    <dc:description xml:lang="en">Conformance Level 1 includes test cases that address absolute
-      requirements. A KML document must satisfy all assertions at this level to achieve minimal
-      conformance.</dc:description>
+    <dc:description xml:lang="en">Conformance Level 1 includes test cases that address absolute 
+requirements. A KML document must satisfy all assertions at this level to achieve minimal conformance</dc:description>
     <dc:isPartOf rdf:resource="http://docs.opengeospatial.org/ts/14-068r2/14-068r2.html"/>
+  </earl:TestRequirement>
+
+  <earl:TestRequirement rdf:about="http://www.opengis.net/spec/KML/2.3/conf/level-2">
+    <dc:title xml:lang="en">KML 2.3 - Conformance Level 2</dc:title>
+    <dc:description xml:lang="en">Includes all tests in Level 1, plus test cases covering requirements that should be satisfied by a KML document. Non-conformance at this level may hinder the utility, portability, or interoperability of the document..</dc:description>
+    <dc:hasPart rdf:resource="http://www.opengis.net/spec/KML/2.3/conf/level-1"/>
   </earl:TestRequirement>
 
   <earl:Assertion rdf:ID="assert-atc-101">
