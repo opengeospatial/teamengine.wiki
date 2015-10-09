@@ -83,7 +83,7 @@ From ISO 19105, A.3:
 "A conformance level is a special kind of conformance class in which requirements of a higher level contain all the requirements of the lower levels."
 </blockquote>
 
-For example, Level 2 contains Level 1 (i.e. L2 {hasPart} L1)
+For example, Level 2 contains Level 1 (i.e. L3 {dc:hasPart} L2 {dc:hasPart} L1)
 </aside>
 
 
