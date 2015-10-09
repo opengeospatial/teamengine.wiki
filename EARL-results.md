@@ -77,6 +77,15 @@ The listing shown below uses the [RDF/XML syntax](http://www.w3.org/TR/rdf-synta
 - each `earl:TestCase` is linked to (dc:isPartOf) the TestRequirement to which it belongs. Better to link via dc:hasPart. For example when defining level 2, you can relate to level 1 via dc:hasPart (note that rather few conformance classes constitute a 'level' that includes some other class--most are independent).
 - include request/response message content for failing tests
 
+<aside>
+From ISO 19105, A.3:
+<blockquote>
+"A conformance level is a special kind of conformance class in which requirements of a higher level contain all the requirements of the lower levels."
+</blockquote>
+
+For example, Level 2 contains Level 1 (i.e. L2 {hasPart} L1)
+</aside>
+
 
 ## References
 - [Evaluation and Report Language (EARL) 1.0 Schema](http://www.w3.org/TR/EARL10-Schema/) (W3C Working Draft)
