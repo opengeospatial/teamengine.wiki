@@ -10,7 +10,7 @@ Current KML message:
     Location:  pointer=xmlns(tns=http://www.opengis.net/kml/2.2)xpointer((//tns:LookAt)[14]) expected [false]    
     but found [true]
 
-Idea:
+## Idea:
 
 Conformance Class: XYZ
 
