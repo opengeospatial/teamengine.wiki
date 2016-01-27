@@ -1,6 +1,6 @@
 Under these conditions of a child test will the parent be marked as **Inherited Failure**:
 
-Child Test Status| Child Type: Mandatory | Child Type: MandatoryIfImplemented
+Child Test Status| Child Type: **Mandatory** or no type | Child Type: **MandatoryIfImplemented**
 --- | --- | ---
 Failed | X | X 
 Skipped | X | 
