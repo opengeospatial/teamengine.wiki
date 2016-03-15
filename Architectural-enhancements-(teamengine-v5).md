@@ -1,6 +1,6 @@
 This enhancement proposal suggests an architecture refactoring and the adoption of a standard test reporting language.
 
-## Separate report presentation from test execution
+## <a name="tes"></a>Separate report presentation from test execution
 
 Split the current web application into two components: 
 - a __Testing Facility__ that:
@@ -24,7 +24,7 @@ __TES endpoints__
 | /ets/{ets-code}/{ets-version}/run | Test run results | GET, POST |
 
 
-## Adopt a standard test results language
+## <a name="earl"></a>Adopt a standard test results language
 
 I recommend adopting the W3C Evaluation and Report Language (EARL) 1.0 Schema, an RDF vocabulary for describing test results:
 
