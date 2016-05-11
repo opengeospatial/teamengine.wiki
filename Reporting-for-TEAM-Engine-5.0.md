@@ -16,6 +16,10 @@ The report should have the same output in XML when the test is run via:
 * rest API
 * web user interface
 
+### Example
+
+https://cloud.githubusercontent.com/assets/3738898/15183739/6dbbe2da-1760-11e6-8093-fb583b7a943c.png
+
 ### Approach:
 
 For the purpose of creating better and generic reporting for all test suites, some of the three reports should be used: CTL test, client test or TestNG test.  TestNG seems the easiest path. If all the tests are transformed to TestNG results a transformer can then be used to converted it to HTML.
