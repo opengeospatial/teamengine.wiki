@@ -18,7 +18,7 @@ The report should have the same output in XML when the test is run via:
 
 ### Example
 
-https://cloud.githubusercontent.com/assets/3738898/15183739/6dbbe2da-1760-11e6-8093-fb583b7a943c.png
+![](https://cloud.githubusercontent.com/assets/3738898/15183739/6dbbe2da-1760-11e6-8093-fb583b7a943c.png)
 
 ### Approach:
 
