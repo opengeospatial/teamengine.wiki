@@ -182,4 +182,4 @@ Location:  line=1 column=121 expected [false] but found [true]</dct:description>
 - [Pointer Methods in RDF 1.0](http://www.w3.org/TR/Pointers-in-RDF10/) (W3C Working Draft)
 - [Representing Content in RDF 1.0](http://www.w3.org/TR/Content-in-RDF10/) (W3C Working Draft)
 - [DCMI Metadata Terms](http://dublincore.org/documents/dcmi-terms/)
-- [Conversion fron EARL to HTML](https://code.google.com/r/chengfei164-rdfextras/source/browse/contrib/earl2xhtml.xsl) (__Warning:__ This is based on a [very old EARL 0.95 draft](http://www.w3.org/2001/03/earl/) from 2001)
+- [Conversion fron EARL to HTML](https://code.google.com/r/chengfei164-rdfextras/source/browse/contrib/earl2xhtml.xsl) (__Warning:__ This is based on a [very old EARL 0.95 draft](http://www.w3.org/2001/03/earl/) from 2001, not the latest working draft)
