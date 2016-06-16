@@ -1,7 +1,8 @@
 # Sample EARL results
 
-The listing shown below uses the [RDF/XML syntax](http://www.w3.org/TR/rdf-syntax-grammar/).
+Listing 1 shows the basic elements of EARL test results using the [RDF/XML syntax](http://www.w3.org/TR/rdf-syntax-grammar/).
 
+**Listing 1**
 ```xml
 <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
          xmlns:earl="http://www.w3.org/ns/earl#" 
@@ -75,7 +76,6 @@ The listing shown below uses the [RDF/XML syntax](http://www.w3.org/TR/rdf-synta
       </earl:TestResult>
     </earl:result>
   </earl:Assertion>
-
 </rdf:RDF>
 ```
 
@@ -91,7 +91,90 @@ From ISO 19105, A.3:
 
 For example, Level 2 contains Level 1 (i.e. `L3 {dc:hasPart} L2 {dc:hasPart} L1`)
 
+Listing 2 shows the output produced by the `EarlReportListener` under development (in [branch task/152](/opengeospatial/teamengine/tree/task/152)). Each earl:TestCase belongs to a higher-level earl:TestRequirement that represents a conformance class.
 
+**Listing 2**
+```xml
+<rdf:RDF
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:earl="http://www.w3.org/ns/earl#"
+    xml:base="http://example.org/earl/">
+  <earl:Assertion rdf:about="assert-1466098100416">
+    <earl:test>
+      <earl:TestCase rdf:about="org/opengis/cite/abc10/level1/Capability1Tests#isEmpty">
+        <dct:isPartOf>
+          <earl:TestRequirement rdf:about="Conformance-Level-1">
+            <dct:title>Conformance Level 1</dct:title>
+          </earl:TestRequirement>
+        </dct:isPartOf>
+        <dct:description>Implements ATC 1-1</dct:description>
+        <dct:title>isEmpty</dct:title>
+      </earl:TestCase>
+    </earl:test>
+    <earl:result>
+      <earl:TestResult rdf:about="result-1466098100416">
+        <earl:outcome rdf:resource="http://www.w3.org/ns/earl#failed"/>
+        <dct:description>Expected empty string. expected [true] but found [false]</dct:description>
+        <dct:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+        >2016-06-16T17:28:20.416Z</dct:date>
+      </earl:TestResult>
+    </earl:result>
+    <earl:subject>
+      <earl:TestSubject rdf:about="file:/W:/tmp/ets-abc10/target/test-classes/atom-feed-2.xml"/>
+    </earl:subject>
+    <earl:assertedBy>
+      <earl:Assertor rdf:about="https://github.com/opengeospatial/teamengine">
+        <dct:description xml:lang="en">Official test harness of the OGC conformance testing program (CITE).</dct:description>
+        <dct:title xml:lang="en">OGC TEAM Engine</dct:title>
+      </earl:Assertor>
+    </earl:assertedBy>
+    <earl:mode rdf:resource="http://www.w3.org/ns/earl#automatic"/>
+  </earl:Assertion>
+  <earl:Assertion rdf:about="assert-1466098100417">
+    <earl:test>
+      <earl:TestCase rdf:about="org/opengis/cite/abc10/level1/Capability1Tests#trim">
+        <dct:isPartOf rdf:resource="Conformance-Level-1"/>
+        <dct:description>Implements ATC 1-2</dct:description>
+        <dct:title>trim</dct:title>
+      </earl:TestCase>
+    </earl:test>
+    <earl:result>
+      <earl:TestResult rdf:about="result-1466098100417">
+        <earl:outcome rdf:resource="http://www.w3.org/ns/earl#passed"/>
+        <dct:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+        >2016-06-16T17:28:20.417Z</dct:date>
+      </earl:TestResult>
+    </earl:result>
+    <earl:subject rdf:resource="file:/W:/tmp/ets-abc10/target/test-classes/atom-feed-2.xml"/>
+    <earl:assertedBy rdf:resource="https://github.com/opengeospatial/teamengine"/>
+    <earl:mode rdf:resource="http://www.w3.org/ns/earl#automatic"/>
+  </earl:Assertion>
+  <earl:Assertion rdf:about="assert-1466098100413">
+    <earl:test>
+      <earl:TestCase rdf:about="org/opengis/cite/abc10/level1/Capability1Tests#docIsValidAtomFeed">
+        <dct:isPartOf rdf:resource="Conformance-Level-1"/>
+        <dct:description>Implements ATC 1-3</dct:description>
+        <dct:title>docIsValidAtomFeed</dct:title>
+      </earl:TestCase>
+    </earl:test>
+    <earl:result>
+      <earl:TestResult rdf:about="result-1466098100413">
+        <earl:outcome rdf:resource="http://www.w3.org/ns/earl#failed"/>
+        <dct:description>1 schema validation error(s) detected.
+Severity: ERROR
+Message: element "Feed" not allowed here; expected element "entry" or "feed"
+Location:  line=1 column=121 expected [false] but found [true]</dct:description>
+        <dct:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+        >2016-06-16T17:28:20.413Z</dct:date>
+      </earl:TestResult>
+    </earl:result>
+    <earl:subject rdf:resource="file:/W:/tmp/ets-abc10/target/test-classes/atom-feed-2.xml"/>
+    <earl:assertedBy rdf:resource="https://github.com/opengeospatial/teamengine"/>
+    <earl:mode rdf:resource="http://www.w3.org/ns/earl#automatic"/>
+  </earl:Assertion>
+</rdf:RDF>
+```
 
 ## References
 - [Evaluation and Report Language (EARL) 1.0 Schema](http://www.w3.org/TR/EARL10-Schema/) (W3C Working Draft)
