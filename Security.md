@@ -5,5 +5,5 @@ There are two fundamental aspects to be considered with respect to addressing se
 1. Users access the test session management app.
 1. The test execution service (TES) accesses a secured SUT on behalf of some user.
 
-In the second case a user grants access to the TES using some kind of delegated authorization mechanism.
+In the second case a user must grant access to the TES using some kind of delegated authorization mechanism.
 
