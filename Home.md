@@ -6,3 +6,4 @@ This Wiki is the collaboration place for TEAM Engine developers.
 - [Architectural enhancements](Architectural-enhancements-(teamengine-v5))
   - [Sample EARL results](EARL-results)
 - [Release process](Release-Process)
+- [Security concerns](Security)
