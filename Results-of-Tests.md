@@ -18,12 +18,13 @@ Failed | X | X
 Skipped | X | 
 Inherited Failure | X | X 
 
-# If child is mandatory if Implemented
+# If parent is MandatoryIfImplemented and it is called
 
-** If it is implemented
-- If all mandatory tests pass then it should pass
+The test should pass if all **mandatory** children tests pass and any optional (or mandatoryIfImplemented) children are implemented correctly.
+
+- If one test that is mandatory is skipped then the parent should fail
 - If an optional test is implemented and it fails, then it should fail that test and the parent test
-- if an optional element is skipped then the test should be marked as skipped
+- If an optional element is skipped then the test should be marked as skipped.
 
 
 
