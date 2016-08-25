@@ -1,5 +1,5 @@
 ## A solution for improving reporting in TEAM ENGINE
-Reporting is expected to be one the major changes in TEAM Engine 5.0. Improving the reporting will allow users to better understand the errors and possible fixes.
+Reporting is expected to be one the major changes in TEAM Engine 5.0. Improving the reporting will allow users to better understand the errors and possible fixes. The report should contain the following information:
 
 ### General Information about the test:
 * Name of the test
@@ -43,7 +43,7 @@ Reporting is expected to be one the major changes in TEAM Engine 5.0. Improving 
 
 Results of TestNG and CTL can be converted to EARL:  http://www.w3.org/TR/EARL10-Schema/.
 
-#### Convert Ctl to TestNG
+#### Convert CTL to TestNG
 
 For the purpose of creating better and generic reporting for all test suites, some of the three reports should be used: CTL test, client test or TestNG test.  TestNG seems the easiest path. If all the tests are transformed to TestNG results a transformer can then be used to converted it to HTML.
 
