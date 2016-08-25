@@ -8,6 +8,8 @@ Possible values for type are:
 - Mandatory (Default if not present)
 - MandatoryIfImplemented
 
+# Inherited Failure
+
 The result of a test that have sub-tests depends on the results of its sub-tests and their types. The table bellows presents the conditions of a child test that will trigger the parent test to be marked as **Inherited Failure**:
 
 Child Test Status| Child Type: Mandatory or no type | Child Type: MandatoryIfImplemented
@@ -15,5 +17,15 @@ Child Test Status| Child Type: Mandatory or no type | Child Type: MandatoryIfImp
 Failed | X | X 
 Skipped | X | 
 Inherited Failure | X | X 
+
+# If child is mandatory if Implemented
+
+** If it is implemented
+- If all mandatory tests pass then it should pass
+- If an optional test is implemented and it fails, then it should fail that test and the parent test
+- if an optional element is skipped then the test should be marked as skipped
+
+
+
 
 
