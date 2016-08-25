@@ -18,7 +18,7 @@ Failed | X | X
 Skipped | X | 
 Inherited Failure | X | X 
 
-# If parent is MandatoryIfImplemented and it is called
+# Pass
 
 The test should pass if all **mandatory** children tests pass and any optional (or mandatoryIfImplemented) children are implemented correctly.
 
