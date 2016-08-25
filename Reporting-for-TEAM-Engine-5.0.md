@@ -41,7 +41,7 @@ Reporting is expected to be one the major changes in TEAM Engine 5.0. Improving 
 
 #### Convert results to EARL
 
-Results of TestNG and CTL can be converted to EARL
+Results of TestNG and CTL can be converted to EARL:  http://www.w3.org/TR/EARL10-Schema/.
 
 #### Convert Ctl to TestNG
 
