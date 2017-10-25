@@ -1,21 +1,37 @@
 # Unit Tests
 
-Method: White Box Testing
+Method(s): White Box Testing
 
 # Integration Tests
 
-Method: White Box Testing, Gray Box Testing, Black Box Testing
+Method(s): White Box Testing, Gray Box Testing, Black Box Testing
 
 # System Tests
 
-Method: Black Box Testing
+Method(s): Black Box Testing
 
 ## Functional Tests
 
-### ST-1: TEAM Engine SoapUI project
+### ST-FT-1: TEAM Engine SoapUI project
 
 Requirements:
 * TODO
 
 Test execution:
+
+| Step | Action | Assert |
+|---|---|---|
+| 1 | TODO | TODO |
+| 2 | TODO | TODO |
+
+### ST-FT-2: TEAM Engine Selenium project
+
+Requirements:
 * TODO
+
+Test execution:
+
+| Step | Action | Assert |
+|---|---|---|
+| 1 | TODO | TODO |
+| 2 | TODO | TODO |
