@@ -46,6 +46,7 @@ Method(s): Black Box Testing
 
 Requirements:
 * TEAM Engine SoapUI project: TODO
+* TEAM Engine with test suites for WFS 2.0 and WMS 1.3 must be installed on the target system.
 
 Test execution:
 
@@ -60,6 +61,7 @@ Test execution:
 
 Requirements:
 * TEAM Engine Selenium project: TODO
+* TEAM Engine with test suites for WFS 2.0 and WMS 1.3 must be installed on the target system.
 
 Test execution:
 
