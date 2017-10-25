@@ -4,10 +4,10 @@ Method(s): White Box Testing
 
 ## UT-1
 
-Test name: Unit tests executed by teamengine Maven project
+Test name: Unit tests executed by TEAM Engine Maven project
 
 Requirements:
-* TODO
+* TEAM Engine Maven project: TODO
 
 Test execution:
 
@@ -22,10 +22,10 @@ Method(s): White Box Testing, Gray Box Testing, Black Box Testing
 
 ## IT-1
 
-Test name: Integration tests executed by teamengine Maven project
+Test name: Integration tests executed by TEAM Engine Maven project
 
 Requirements:
-* TODO
+* TEAM Engine Maven project: TODO
 
 Test execution:
 
@@ -45,7 +45,7 @@ Method(s): Black Box Testing
 Test name: TEAM Engine SoapUI project
 
 Requirements:
-* TODO
+* TEAM Engine SoapUI project: TODO
 
 Test execution:
 
@@ -59,7 +59,7 @@ Test execution:
 Test name: TEAM Engine Selenium project
 
 Requirements:
-* TODO
+* TEAM Engine Selenium project: TODO
 
 Test execution:
 
