@@ -8,6 +8,7 @@ Method(s): White Box Testing
 
 Requirements:
 * TEAM Engine Maven project: TODO
+* Installation of Maven 3.3.
 
 Test execution:
 
@@ -25,6 +26,7 @@ Method(s): White Box Testing, Gray Box Testing, Black Box Testing
 
 Requirements:
 * TEAM Engine Maven project: TODO
+* Installation of Maven 3.3.
 
 Test execution:
 
