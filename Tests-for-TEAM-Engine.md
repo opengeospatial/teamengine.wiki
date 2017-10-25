@@ -12,7 +12,9 @@ Method(s): Black Box Testing
 
 ## Functional Tests
 
-### ST-FT-1: TEAM Engine SoapUI project
+### ST-FT-1
+
+Test name: TEAM Engine SoapUI project
 
 Requirements:
 * TODO
@@ -24,7 +26,9 @@ Test execution:
 | 1 | TODO | TODO |
 | 2 | TODO | TODO |
 
-### ST-FT-2: TEAM Engine Selenium project
+### ST-FT-2
+
+Test name: TEAM Engine Selenium project
 
 Requirements:
 * TODO
