@@ -14,7 +14,6 @@ Test execution:
 | Step | Action | Assert |
 |---|---|---|
 | 1 | TODO | There must be no failures |
-| 2 | TODO | TODO |
 
 # Integration Tests
 
@@ -32,7 +31,6 @@ Test execution:
 | Step | Action | Assert |
 |---|---|---|
 | 1 | TODO | There must be no failures |
-| 2 | TODO | TODO |
 
 # System Tests
 
@@ -54,7 +52,6 @@ Test execution:
 | Step | Action | Assert |
 |---|---|---|
 | 1 | TODO | There must be no failures |
-| 2 | TODO | TODO |
 
 ### ST-FT-2
 
@@ -70,4 +67,3 @@ Test execution:
 | Step | Action | Assert |
 |---|---|---|
 | 1 | TODO | There must be no failures |
-| 2 | TODO | TODO |
