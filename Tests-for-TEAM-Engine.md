@@ -7,14 +7,14 @@ Method(s): White Box Testing
 **Test name: Unit tests executed by TEAM Engine Maven project**
 
 Requirements:
-* TEAM Engine Maven project: TODO
+* TEAM Engine Maven project: https://github.com/opengeospatial/teamengine
 * Installation of Maven 3.3.
 
 Test execution:
 
 | Step | Action | Assert |
 |---|---|---|
-| 1 | TODO | There must be no failures |
+| 1 | Clone Maven project and execute Maven with ```mvn clean install``` | There must be no failures |
 
 # Integration Tests
 
@@ -25,14 +25,14 @@ Method(s): White Box Testing, Gray Box Testing, Black Box Testing
 **Test name: Integration tests executed by TEAM Engine Maven project**
 
 Requirements:
-* TEAM Engine Maven project: TODO
+* TEAM Engine Maven project: https://github.com/opengeospatial/teamengine
 * Installation of Maven 3.3.
 
 Test execution:
 
 | Step | Action | Assert |
 |---|---|---|
-| 1 | TODO | There must be no failures |
+| 1 | Clone Maven project and execute Maven with ```mvn clean install``` | There must be no failures |
 
 # System Tests
 
