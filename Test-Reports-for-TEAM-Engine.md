@@ -11,7 +11,7 @@
 
 ## Template for Test Report
 
-```Test report```
+**Test Report**
 
 * Name of tester:
 * Date:
