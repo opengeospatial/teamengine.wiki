@@ -45,7 +45,7 @@ Method(s): Black Box Testing
 **Test name: TEAM Engine SoapUI project**
 
 Requirements:
-* TEAM Engine SoapUI project: TODO
+* TEAM Engine SoapUI project: TEAM-Engine-soapui-project.xml.zip
 * Installation of SoapUI 5.3.
 * TEAM Engine with test suites for WFS 2.0 version 1.26 and WMS 1.3.0 version 1.23 must be installed on the target system.
 
@@ -53,19 +53,19 @@ Test execution:
 
 | Step | Action | Assert |
 |---|---|---|
-| 1 | TODO | There must be no failures |
+| 1 | Execute SoapUI test suite | There must be no failures |
 
 ### ST-FT-2
 
 **Test name: TEAM Engine Selenium project**
 
 Requirements:
-* TEAM Engine Selenium project: TODO
-* Installation of Firefox 54 with Selenium IDE plugin installed.
+* TEAM Engine Selenium project: TEAM-Engine-Selenium.html.zip
+* Installation of Firefox with Katalon Recorder plugin installed.
 * TEAM Engine with test suites for WFS 2.0 version 1.26 and WMS 1.3.0 version 1.23 must be installed on the target system.
 
 Test execution:
 
 | Step | Action | Assert |
 |---|---|---|
-| 1 | TODO | There must be no failures |
+| 1 | Execute Selenium test suite | There must be no failures |
