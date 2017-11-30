@@ -13,10 +13,10 @@
 
 **Test Report**
 
-* Name of tester:
-* Date:
-* Executed test plan/ tests:
-* Informations about test environment:
+* _Name of tester:_
+* _Date:_
+* _Executed test plan/ tests:_
+* _Informations about test environment:_
 
 | Test | Result |
 |---|---|
