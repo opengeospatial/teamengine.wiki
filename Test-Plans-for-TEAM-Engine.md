@@ -25,16 +25,7 @@ This test plan defines a set of tests which must be executed. All test execution
 
 ### Test Report
 
-* Report must document result of all tests listed under "Tests".
-* Report must include following metadata of test execution:
-  * Name of tester
-  * Date
-  * Informations about test environment
-  * TODO
-
-#### Template for Test Report
-
-TODO
+* https://github.com/opengeospatial/teamengine/wiki/Test-Reports-for-TEAM-Engine#test-report-for-team-engine
 
 # System Test Plan for new Installations
 
@@ -53,13 +44,4 @@ This test plan defines a set of tests which must be executed. All test execution
 
 ### Test Report
 
-* Report must document result of all tests listed under "Tests".
-* Report must include following metadata of test execution:
-  * Name of tester
-  * Date
-  * Informations about test environment
-  * TODO
-
-#### Template for Test Report
-
-TODO
+* https://github.com/opengeospatial/teamengine/wiki/Test-Reports-for-TEAM-Engine#test-report-for-team-engine
