@@ -12,9 +12,16 @@ This test plan defines a set of tests which must be executed. All test execution
 
 #### Unit Tests
 
+* UT-1: https://github.com/opengeospatial/teamengine/wiki/Tests-for-TEAM-Engine#ut-1
+
 #### Integration Tests
 
+* IT-1: https://github.com/opengeospatial/teamengine/wiki/Tests-for-TEAM-Engine#it-1
+
 #### System Tests
+
+* ST-FT-1: https://github.com/opengeospatial/teamengine/wiki/Tests-for-TEAM-Engine#st-ft-1
+* ST-FT-2: https://github.com/opengeospatial/teamengine/wiki/Tests-for-TEAM-Engine#st-ft-2
 
 ### Test Report
 
@@ -23,9 +30,11 @@ This test plan defines a set of tests which must be executed. All test execution
   * Name of tester
   * Date
   * Informations about test environment
-  * ...
+  * TODO
 
 #### Template for Test Report
+
+TODO
 
 # System Test Plan for new Installations
 
@@ -39,6 +48,9 @@ This test plan defines a set of tests which must be executed. All test execution
 
 ### Tests
 
+* ST-FT-1: https://github.com/opengeospatial/teamengine/wiki/Tests-for-TEAM-Engine#st-ft-1
+* ST-FT-2: https://github.com/opengeospatial/teamengine/wiki/Tests-for-TEAM-Engine#st-ft-2
+
 ### Test Report
 
 * Report must document result of all tests listed under "Tests".
@@ -46,6 +58,8 @@ This test plan defines a set of tests which must be executed. All test execution
   * Name of tester
   * Date
   * Informations about test environment
-  * ...
+  * TODO
 
 #### Template for Test Report
+
+TODO
