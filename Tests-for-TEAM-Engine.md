@@ -47,7 +47,7 @@ Method(s): Black Box Testing
 Requirements:
 * TEAM Engine SoapUI project: TEAM-Engine-soapui-project.xml.zip
 * Installation of SoapUI 5.3.
-* TEAM Engine with test suites for WFS 2.0 version 1.26 and WMS 1.3.0 version 1.23 must be installed on the target system.
+* TEAM Engine with test suites for WFS 2.0 version 1.27 and WMS 1.3.0 version 1.23 must be installed on the target system.
 
 Test execution:
 
@@ -62,7 +62,7 @@ Test execution:
 Requirements:
 * TEAM Engine Selenium project: TEAM-Engine-Selenium.html.zip
 * Installation of Firefox with Katalon Recorder plugin installed.
-* TEAM Engine with test suites for WFS 2.0 version 1.26 and WMS 1.3.0 version 1.23 must be installed on the target system.
+* TEAM Engine with test suites for WFS 2.0 version 1.27 must be installed on the target system.
 
 Test execution:
 
