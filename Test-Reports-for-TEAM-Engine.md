@@ -7,7 +7,6 @@
   * Date
   * Executed test plan/ tests
   * Informations about test environment
-  * TODO
 
 ## Template for Test Report
 
