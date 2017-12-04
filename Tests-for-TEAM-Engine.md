@@ -57,15 +57,15 @@ Test execution:
 
 ### ST-FT-2
 
-**Test name: TEAM Engine Selenium project**
+**Test name: TEAM Engine Katalon project**
 
 Requirements:
-* TEAM Engine Selenium project: TEAM-Engine-Selenium.html.zip
-* Installation of Firefox with Katalon Recorder plugin installed.
+* TEAM Engine Katalon project: TEAM-Engine-Katalon.html.zip
+* Installation of Firefox with Katalon plugin installed.
 * TEAM Engine with test suites for WFS 2.0 version 1.27 must be installed on the target system.
 
 Test execution:
 
 | Step | Action | Assert |
 |---|---|---|
-| 1 | Execute Selenium test suite | There must be no failures |
+| 1 | Execute Katalon test suite | There must be no failures |
