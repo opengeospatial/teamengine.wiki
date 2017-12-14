@@ -15,7 +15,7 @@
 * _Name of tester:_
 * _Date:_
 * _Executed test plan/ tests:_
-* _Informations about test environment:_
+* _Informations about test environment(s):_
 
 | Test | Result |
 |---|---|
