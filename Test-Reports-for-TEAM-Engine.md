@@ -6,6 +6,7 @@
   * Name of tester
   * Date
   * Executed test plan/ tests
+  * Tested version of TEAM Engine
   * Informations about test environment(s)
 
 ## Template for Test Report
@@ -15,6 +16,7 @@
 * _Name of tester:_
 * _Date:_
 * _Executed test plan/ tests:_
+* _Tested version of TEAM Engine:_
 * _Informations about test environment(s):_
 
 | Test | Result |
