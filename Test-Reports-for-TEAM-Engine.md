@@ -6,7 +6,7 @@
   * Name of tester
   * Date
   * Executed test plan/ tests
-  * Informations about test environment
+  * Informations about test environment(s)
 
 ## Template for Test Report
 
