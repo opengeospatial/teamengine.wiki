@@ -5,8 +5,8 @@
 * Report must include following metadata of test execution:
   * Name of tester
   * Date
-  * Executed test plan/ tests
   * Tested version of TEAM Engine
+  * Executed test plan/ tests
   * Informations about test environment(s)
 
 ## Template for Test Report
@@ -15,8 +15,8 @@
 
 * _Name of tester:_
 * _Date:_
-* _Executed test plan/ tests:_
 * _Tested version of TEAM Engine:_
+* _Executed test plan/ tests:_
 * _Informations about test environment(s):_
 
 | Test | Result |
