@@ -8,7 +8,7 @@ Method(s): White Box Testing
 
 Requirements:
 * TEAM Engine Maven project: https://github.com/opengeospatial/teamengine
-* Installation of Maven 3.3.
+* Installation of Maven 3.3+.
 
 Test execution:
 
@@ -26,7 +26,7 @@ Method(s): White Box Testing, Gray Box Testing, Black Box Testing
 
 Requirements:
 * TEAM Engine Maven project: https://github.com/opengeospatial/teamengine
-* Installation of Maven 3.3.
+* Installation of Maven 3.3+.
 
 Test execution:
 
@@ -46,7 +46,7 @@ Method(s): Black Box Testing
 
 Requirements:
 * TEAM Engine SoapUI project: TEAM-Engine-soapui-project.xml.zip
-* Installation of SoapUI 5.3.
+* Installation of SoapUI 5.3+.
 * TEAM Engine with test suites for WFS 2.0 version 1.27 and WMS 1.3.0 version 1.23 must be installed on the target system.
 
 Test execution:
@@ -57,15 +57,15 @@ Test execution:
 
 ### ST-FT-2
 
-**Test name: TEAM Engine Katalon project**
+**Test name: TEAM Engine web browser interface**
 
 Requirements:
-* TEAM Engine Katalon project: TEAM-Engine-Katalon.html.zip
-* Installation of Firefox with Katalon plugin installed.
-* TEAM Engine with test suites for WFS 2.0 version 1.27 must be installed on the target system.
+* Installation of web browser.
+* TEAM Engine with test suites for WFS 2.0 version 1.27 and WMS 1.3.0 version 1.23 must be installed on the target system.
 
 Test execution:
 
 | Step | Action | Assert |
 |---|---|---|
-| 1 | Execute Katalon test suite | There must be no failures |
+| 1 | Execute WFS 2.0 test suite via web browser interface | New HTML and old report must be viewable and no unexpected errors occur |
+| 2 | Execute WMS 1.3.0 test suite via web browser interface | Old report must be viewable and no unexpected errors occur |
