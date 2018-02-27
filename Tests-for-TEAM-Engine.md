@@ -57,7 +57,7 @@ Test execution:
 
 ### ST-FT-2
 
-**Test name: TEAM Engine web browser interface**
+**Test name: Web browser interface**
 
 Requirements:
 * Installation of web browser.
