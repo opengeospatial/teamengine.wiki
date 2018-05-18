@@ -67,5 +67,5 @@ Test execution:
 
 | Step | Action | Assert |
 |---|---|---|
-| 1 | Execute WFS 2.0 test suite via web browser interface | New HTML and old report must be viewable and no unexpected errors occur |
-| 2 | Execute WMS 1.3.0 test suite via web browser interface | Old report must be viewable and no unexpected errors occur |
+| 1 | Execute WFS 2.0 test suite via web browser interface | No unexpected errors occur |
+| 2 | Execute WMS 1.3.0 test suite via web browser interface | No unexpected errors occur |
