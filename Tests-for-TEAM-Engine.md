@@ -47,7 +47,7 @@ Method(s): Black Box Testing
 Requirements:
 * TEAM Engine SoapUI project: [TEAM-Engine-soapui-project.xml](https://github.com/opengeospatial/teamengine/blob/master/src/test/resources/soapui/TEAM-Engine-soapui-project.xml)
 * Installation of SoapUI 5.4+.
-* TEAM Engine with test suites for WFS 2.0 and WMS 1.3.0 must be installed on the target system.
+* TEAM Engine with test suites for WFS 2.0 and WMS 1.3.0 must be installed on target system.
 
 Test execution:
 
@@ -61,7 +61,7 @@ Test execution:
 
 Requirements:
 * Installation of web browser.
-* TEAM Engine with test suites for WFS 2.0 and WMS 1.3.0 must be installed on the target system.
+* TEAM Engine with test suites for WFS 2.0 and WMS 1.3.0 must be installed on target system.
 
 Test execution:
 
