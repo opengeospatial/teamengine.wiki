@@ -1,7 +1,7 @@
 TEAM Engine is in incubation at OSGEO. We never moved it forward. The questions in this checklist need to be filled:
 https://www.osgeo.org/wp-content/uploads/graduation_checklist.pdf
 
-GeoServer Incubation Checklist
+TEAM Engine Incubation Checklist
 ==============================
 
 Page to be filled in based on: [Project Graduation
@@ -17,24 +17,24 @@ Open
 
 1. Open: projects are expected to function in an open and public manner
 and include:
-   * [ ] Open source license (s): comment_here
-   * [ ] Open communication channels: comment_here
+   * [ ] Open source license (s): Apache License 2.0
+   * [ ] Open communication channels: Mailing lists and GitHub issue tracker
    * [ ] Open decision making process:  comment_here
 2. Active and healthy community:
    * [ ] The project should have a community of developers and users who
     actively collaborate and support each other in a healthy way.
-     * comment_here
+     * Collaboration via GitHub issue tracker
    * [ ] Long term viability of the project is demonstrated by showing
      participation and direction from multiple developers, who come from
      multiple organisations.
-     * comment_here
+     * Multiple companies participate.
 
 Copyright and License
 ---------------------
 
 1. All project source code is available under an Open Source
 license.
-   * [ ] [XYZ License Page](link_to_license)
+   * [ ] [Apache License 2.0](https://github.com/opengeospatial/teamengine/blob/master/LICENSE.txt)
 
 2. Project documentation is available under an open license.
    * [ ] [User Manual](link_to_user_manual)
