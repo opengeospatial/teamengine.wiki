@@ -37,7 +37,7 @@ license.
    * [ ] [Apache License 2.0](https://github.com/opengeospatial/teamengine/blob/master/LICENSE.txt)
 
 2. Project documentation is available under an open license.
-   * [ ] [User Manual](link_to_user_manual)
+   * [ ] [User Manual](http://opengeospatial.github.io/teamengine/)
    * [ ] [License of user Manual](link_to_license_user_manual)
 
 3. The project code, documentation and data has been adequately
