@@ -61,7 +61,7 @@ Process
 
 2. The project uses an issue tracker and keeps the status of the
 issue tracker up to date:   
-   * [ ] comment_here
+   * [x] https://github.com/opengeospatial/teamengine/issues
 
 3. The project has documented its management processes:
    * [ ] comment_here
@@ -70,9 +70,9 @@ Documentation
 -------------
 
 1. The project has user documentation
-   * [ ] Including sufficient detail to guide a new user through
+   * [x] Including sufficient detail to guide a new user through
      performing the core functionality provided by the application:
-     * comment_here
+     * http://opengeospatial.github.io/teamengine/
 
 2. The project has developer documentation:
    * [ ] [Developers Documentation](link _to_developers_documentation)
