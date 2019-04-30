@@ -23,11 +23,11 @@ and include:
 2. Active and healthy community:
    * [ ] The project should have a community of developers and users who
     actively collaborate and support each other in a healthy way.
-     * Collaboration via GitHub issue tracker
+     * Collaboration is done via GitHub issue tracker.
    * [ ] Long term viability of the project is demonstrated by showing
      participation and direction from multiple developers, who come from
      multiple organisations.
-     * Multiple companies participate.
+     * Multiple companies participate in project.
 
 Copyright and License
 ---------------------
@@ -61,23 +61,25 @@ Process
 
 2. The project uses an issue tracker and keeps the status of the
 issue tracker up to date:   
-   * [x] https://github.com/opengeospatial/teamengine/issues
+   * [ ] https://github.com/opengeospatial/teamengine/issues
 
 3. The project has documented its management processes:
-   * [ ] comment_here
+   * [ ] There are several documents about the management process.
+     * [Releasing Tests to the OGC Testing Infrastructure](https://github.com/opengeospatial/cite/wiki/Releasing-Tests-to-the-OGC-Testing-Infrastructure)
+     * ...
 
 Documentation
 -------------
 
 1. The project has user documentation
-   * [x] Including sufficient detail to guide a new user through
+   * [ ] Including sufficient detail to guide a new user through
      performing the core functionality provided by the application:
      * http://opengeospatial.github.io/teamengine/
 
 2. The project has developer documentation:
    * [ ] [Developers Documentation](link _to_developers_documentation)
    * [ ] Including checkout and build instructions:
-      * [Check out and build instructions](link _to_checkout_build_instructions)
+      * [Check out and build instructions](https://github.com/opengeospatial/teamengine/blob/master/README.md)
    * [ ] Including commented code, ideally published for developer use.
       * comment_here
    * [ ] Providing sufficient detail for an experience programmer to
