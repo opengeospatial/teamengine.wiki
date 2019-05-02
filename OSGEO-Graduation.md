@@ -66,7 +66,7 @@ issue tracker up to date:
 3. The project has documented its management processes:
    * [ ] There are several documents about the management process.
      * [Releasing Tests to the OGC Testing Infrastructure](https://github.com/opengeospatial/cite/wiki/Releasing-Tests-to-the-OGC-Testing-Infrastructure)
-     * ...
+     * [Approving a test](https://github.com/opengeospatial/cite/wiki/Approving-a-test)
 
 Documentation
 -------------
@@ -77,7 +77,7 @@ Documentation
      * http://opengeospatial.github.io/teamengine/
 
 2. The project has developer documentation:
-   * [ ] [Developers Documentation](link _to_developers_documentation)
+   * [ ] [Developers Documentation](https://github.com/opengeospatial/cite/wiki#development-of-tests)
    * [ ] Including checkout and build instructions:
       * [Check out and build instructions](https://github.com/opengeospatial/teamengine/blob/master/README.md)
    * [ ] Including commented code, ideally published for developer use.
@@ -91,7 +91,7 @@ Release Procedure
 -----------------
 
 1. The project follows a defined release process:
-   * [ ] comment_here
+   * [ ] Release process is documented here: [Releasing Tests to the OGC Testing Infrastructure](https://github.com/opengeospatial/cite/wiki/Releasing-Tests-to-the-OGC-Testing-Infrastructure)
    * [ ] Which includes execution of the testing process before releasing
     a stable release.
      * comment_here
