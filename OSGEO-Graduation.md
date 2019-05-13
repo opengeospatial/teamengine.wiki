@@ -138,7 +138,7 @@ SAC
 ---
 
 1. The following should be set up:
-[http://geoserver.osgeo.org](http://geoserver.osgeo.org) domain name
+[http://teamengine.osgeo.org](http://teamengine.osgeo.org) domain name
    * [ ] comment_here_can_say_no_requested_if_project_allready_has_it
 2. A project may optionally request SAC help to make use of:
    * [ ] OSGeo issue tracker - comment_here_can_say_no_requested_if_project_allready_has_it
