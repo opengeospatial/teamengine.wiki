@@ -57,7 +57,7 @@ Process
 -------
 
 1. The project has code under configuration management:   
-   * [ ] comment_here
+   * [ ] Git version control system is used.
 
 2. The project uses an issue tracker and keeps the status of the
 issue tracker up to date:   
