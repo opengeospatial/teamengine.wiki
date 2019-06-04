@@ -81,7 +81,7 @@ Documentation
    * [ ] Including checkout and build instructions:
       * [Check out and build instructions](https://github.com/opengeospatial/teamengine/blob/master/README.md)
    * [ ] Including commented code, ideally published for developer use.
-      * comment_here
+      * We don't have commented code requirements because we prefer understandable class and method names.
    * [ ] Providing sufficient detail for an experience programmer to
     contribute patches or a new module in accordance with the project’s
     programming conventions.
