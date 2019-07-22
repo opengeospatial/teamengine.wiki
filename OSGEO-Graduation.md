@@ -4,9 +4,6 @@ https://www.osgeo.org/wp-content/uploads/graduation_checklist.pdf
 TEAM Engine Incubation Checklist
 ==============================
 
-Page to be filled in based on: [Project Graduation
-Checklist](http://www.osgeo.org/incubator/process/project_graduation_checklist.html)
-
 *Note: This is a template. Replace comment_here and link_to_... texts with your own responses.*
 
 Incubation Checklist
