@@ -34,9 +34,9 @@ Step 1: Automated Review
 
 -   :grey_question: [[https://github.com/opengeospatial/teamengine](https://github.com/opengeospatial/teamengine)]
 
--   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-tests](https://github.com/opengeospatial/teamengine/tree/master/teamengine-tests)]
+-   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-tests](https://github.com/opengeospatial/teamengine/tree/master/teamengine-tests)] - GEH
 
--   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-resources](https://github.com/opengeospatial/teamengine/tree/master/teamengine-resources)]
+-   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-resources](https://github.com/opengeospatial/teamengine/tree/master/teamengine-resources)] - GEH
 
 -   :grey_question: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi](https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi)]
 
