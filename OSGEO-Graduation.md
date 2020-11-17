@@ -96,7 +96,7 @@ Release Procedure
    * [ ] The Test Plans are [here](https://github.com/opengeospatial/teamengine/wiki/Test-Plans-for-TEAM-Engine).
 
 3. Release and testing processes provide sufficient detail for an experienced programmer to follow.
-   * [ ] comment_here
+   * [ ] The processes are described step-by-step, with details of commands to execute. Therefore any programmer could follow successfully.
 
 OSGeo Committees and Community
 ==============================
