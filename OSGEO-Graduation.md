@@ -79,10 +79,10 @@ Documentation
       * [Check out and build instructions](https://github.com/opengeospatial/teamengine/blob/master/README.md)
    * [ ] Including commented code, ideally published for developer use.
       * We don't have commented code requirements because we prefer understandable class and method names.
-   * [ ] Providing sufficient detail for an experience programmer to
+   * [ ] Providing sufficient detail for an experienced programmer to
     contribute patches or a new module in accordance with the project’s
     programming conventions.
-      * comment_here
+      * Created [CONTRIBUTING.md](https://github.com/opengeospatial/teamengine/blob/master/CONTRIBUTING.md) file
 
 Release Procedure
 -----------------
