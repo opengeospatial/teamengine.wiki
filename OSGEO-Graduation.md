@@ -90,11 +90,10 @@ Release Procedure
 1. The project follows a defined release process:
    * [ ] Release process is documented here: [Releasing Tests to the OGC Testing Infrastructure](https://github.com/opengeospatial/cite/wiki/Releasing-Tests-to-the-OGC-Testing-Infrastructure)
    * [ ] Which includes execution of the testing process before releasing
-    a stable release. The Test Plans are [here](https://github.com/opengeospatial/teamengine/wiki/Test-Plans-for-TEAM-Engine).
+    a stable release. Addressed by wiki page on [Releasing Tests to the OGC Testing Infrastructure](https://github.com/opengeospatial/cite/wiki/Releasing-Tests-to-the-OGC-Testing-Infrastructure)
 
 2. The project follows a documented testing process.
-   * [ ] comment_here
-   * [ ] comment_here
+   * [ ] The Test Plans are [here](https://github.com/opengeospatial/teamengine/wiki/Test-Plans-for-TEAM-Engine).
 
 3. Release and testing processes provide sufficient detail for an experienced programmer to follow.
    * [ ] comment_here
