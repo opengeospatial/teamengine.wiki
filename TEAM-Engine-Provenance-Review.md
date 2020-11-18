@@ -34,13 +34,7 @@ Some files are missing source headers.
 
 Some files are missing source headers.
 
--   :white_check_mark: :heavy_exclamation_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-console](https://github.com/opengeospatial/teamengine/tree/master/teamengine-console)] - GEH
-
-Some files are missing source headers.
-
--   :white_check_mark: :heavy_exclamation_mark: [[https://github.com/opengeospatial/teamengine](https://github.com/opengeospatial/teamengine)] - GEH
-
-Some files are missing source headers.
+-   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-console](https://github.com/opengeospatial/teamengine/tree/master/teamengine-console)] - GEH
 
 -   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-tests](https://github.com/opengeospatial/teamengine/tree/master/teamengine-tests)] - GEH
 
