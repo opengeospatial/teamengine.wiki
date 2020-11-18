@@ -50,9 +50,9 @@ Some files are missing source headers.
 
 Some files are missing source headers.
 
--   :white_check_mark: :heavy_exclamation_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-realm](https://github.com/opengeospatial/teamengine/tree/master/teamengine-realm)] - GEH
+-   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-realm](https://github.com/opengeospatial/teamengine/tree/master/teamengine-realm)] - GEH
 
-Some files are missing source headers.
+
 
 Step 2: Manual Review
 =============
