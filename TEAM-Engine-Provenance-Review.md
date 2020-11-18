@@ -26,26 +26,41 @@ Step 1: Automated Review
 
 **Modules**
 
--   :grey_question: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-core](https://github.com/opengeospatial/teamengine/tree/master/teamengine-core)]
+-   :white_check_mark: :heavy_exclamation_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-core](https://github.com/opengeospatial/teamengine/tree/master/teamengine-core)] - GEH
 
--   :grey_question: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-web](https://github.com/opengeospatial/teamengine/tree/master/teamengine-web)]
+Some files are missing source headers.
 
--   :grey_question: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-console](https://github.com/opengeospatial/teamengine/tree/master/teamengine-console)]
+-   :white_check_mark: :heavy_exclamation_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-web](https://github.com/opengeospatial/teamengine/tree/master/teamengine-web)] - GEH
 
--   :grey_question: [[https://github.com/opengeospatial/teamengine](https://github.com/opengeospatial/teamengine)]
+Some files are missing source headers.
+
+-   :white_check_mark: :heavy_exclamation_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-console](https://github.com/opengeospatial/teamengine/tree/master/teamengine-console)] - GEH
+
+Some files are missing source headers.
+
+-   :white_check_mark: :heavy_exclamation_mark: [[https://github.com/opengeospatial/teamengine](https://github.com/opengeospatial/teamengine)] - GEH
+
+Some files are missing source headers.
 
 -   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-tests](https://github.com/opengeospatial/teamengine/tree/master/teamengine-tests)] - GEH
 
 -   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-resources](https://github.com/opengeospatial/teamengine/tree/master/teamengine-resources)] - GEH
 
--   :grey_question: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi](https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi)]
+-   :white_check_mark: :heavy_exclamation_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi](https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi)] - GEH
 
--   :grey_question: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-virtualization](https://github.com/opengeospatial/teamengine/tree/master/teamengine-virtualization)]
+Some files are missing source headers.
 
--   :grey_question: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi-ctl](https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi-ctl)]
+-   :white_check_mark: :heavy_exclamation_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-virtualization](https://github.com/opengeospatial/teamengine/tree/master/teamengine-virtualization)] - GEH
 
--   :grey_question: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-realm](https://github.com/opengeospatial/teamengine/tree/master/teamengine-realm)]
+Some files are missing source headers.
 
+-   :white_check_mark: :heavy_exclamation_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi-ctl](https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi-ctl)] - GEH
+
+Some files are missing source headers.
+
+-   :white_check_mark: :heavy_exclamation_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-realm](https://github.com/opengeospatial/teamengine/tree/master/teamengine-realm)] - GEH
+
+Some files are missing source headers.
 
 Step 2: Manual Review
 =============
