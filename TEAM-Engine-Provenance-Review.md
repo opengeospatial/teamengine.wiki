@@ -50,9 +50,7 @@ Some files are missing source headers.
 
 Some files are missing source headers.
 
--   :white_check_mark: :heavy_exclamation_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-virtualization](https://github.com/opengeospatial/teamengine/tree/master/teamengine-virtualization)] - GEH
-
-Some files are missing source headers.
+-   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-virtualization](https://github.com/opengeospatial/teamengine/tree/master/teamengine-virtualization)] - GEH
 
 -   :white_check_mark: :heavy_exclamation_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi-ctl](https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi-ctl)] - GEH
 
