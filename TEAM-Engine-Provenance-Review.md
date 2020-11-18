@@ -61,3 +61,66 @@ We then carefully check java source file headers here, and explore git history t
 * The initial version of TEAM Engine was by Northrop Grumman.
 
 * The source code was previously available under a Mozilla licence. See the [early commits](https://github.com/opengeospatial/teamengine/commits/master?after=345506b1dca3c1b407a7136ffb3cafd21ccb6dca+1014&branch=master).
+
+
+Tools
+=============
+
+The following python script was used to help detect source files that were missing headers.
+
+```python
+
+import glob,os
+
+# This script is used to help generate a Provenance Review
+
+modules = []
+
+
+def findMavenLibraries(d):
+
+    for path in os.listdir(d):
+        full_path = os.path.join(d, path)
+        if os.path.isfile(full_path):
+            if 'pom.xml' in full_path:
+                modules.append(full_path)
+
+        else:
+            findMavenLibraries(full_path)
+
+
+
+def findSourceHeader(d):
+
+    for path in os.listdir(d):
+        full_path = os.path.join(d, path)
+        if os.path.isfile(full_path):
+            if full_path.endswith('.java'):
+                #print('JAVA '+full_path)
+                with open(full_path, 'r') as file:
+                    data = file.read().replace('\n', '')
+                    trimmeddata = data.strip()
+                    if trimmeddata.startswith('package'):
+                        print ('No source header found in '+full_path)
+                        
+
+        else:
+            findSourceHeader(full_path)
+
+findMavenLibraries('/Users/ogc/Documents/GitHub/teamengine')
+outfile = open('output3.txt','w')
+for module in modules:    
+    modulepath = module.replace('/pom.xml','').replace('/Users/ogc/Documents/GitHub/teamengine/','https://github.com/opengeospatial/teamengine/tree/master/')
+    modulepath = modulepath.replace('/pom.xml','').replace('/Users/ogc/Documents/GitHub/teamengine','https://github.com/opengeospatial/teamengine')
+    print ('== Module '+modulepath)
+    outfile.write('-   :grey_question: [['+modulepath+']('+modulepath+')] \n \n')
+    print ('\n')    
+    findSourceHeader(module.replace('/pom.xml',''))
+    #print('Number of files without copyright statement '+str(countOfNoCopyrightFiles))
+    print ('\n')
+outfile.close()
+
+
+
+
+```
