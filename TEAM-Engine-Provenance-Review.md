@@ -116,7 +116,6 @@ for module in modules:
     outfile.write('-   :grey_question: [['+modulepath+']('+modulepath+')] \n \n')
     print ('\n')    
     findSourceHeader(module.replace('/pom.xml',''))
-    #print('Number of files without copyright statement '+str(countOfNoCopyrightFiles))
     print ('\n')
 outfile.close()
 
