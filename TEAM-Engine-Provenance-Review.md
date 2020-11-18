@@ -67,6 +67,6 @@ Step 2: Manual Review
 
 We then carefully check java source file headers here, and explore git history to double check where files came from.
 
-**Modules**
+* The initial version of TEAM Engine was by Northrop Grumman.
 
-TBA
+* The source code was previously available under a Mozilla licence. See the [early commits](https://github.com/opengeospatial/teamengine/commits/master?after=345506b1dca3c1b407a7136ffb3cafd21ccb6dca+1014&branch=master).
