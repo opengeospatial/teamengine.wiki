@@ -48,7 +48,6 @@ Some files are missing source headers.
 
 -   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi-ctl](https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi-ctl)] - GEH
 
-Some files are missing source headers.
 
 -   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-realm](https://github.com/opengeospatial/teamengine/tree/master/teamengine-realm)] - GEH
 
