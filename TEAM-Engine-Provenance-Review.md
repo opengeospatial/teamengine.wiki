@@ -92,8 +92,7 @@ def findSourceHeader(d):
     for path in os.listdir(d):
         full_path = os.path.join(d, path)
         if os.path.isfile(full_path):
-            if full_path.endswith('.java'):
-                #print('JAVA '+full_path)
+            if full_path.endswith('.java'):           
                 with open(full_path, 'r') as file:
                     data = file.read().replace('\n', '')
                     trimmeddata = data.strip()
