@@ -30,9 +30,7 @@ Step 1: Automated Review
 
 Some files are missing source headers.
 
--   :white_check_mark: :heavy_exclamation_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-web](https://github.com/opengeospatial/teamengine/tree/master/teamengine-web)] - GEH
-
-Some files are missing source headers.
+-   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-web](https://github.com/opengeospatial/teamengine/tree/master/teamengine-web)] - GEH
 
 -   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-console](https://github.com/opengeospatial/teamengine/tree/master/teamengine-console)] - GEH
 
