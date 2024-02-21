@@ -26,27 +26,27 @@ Step 1: Automated Review
 
 **Modules**
 
--   :white_check_mark: :heavy_exclamation_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-core](https://github.com/opengeospatial/teamengine/tree/master/teamengine-core)] - GEH
+-   :white_check_mark: :heavy_exclamation_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-core](https://github.com/opengeospatial/teamengine/tree/master/teamengine-core)]
 
 Some files are missing source headers.
 
--   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-web](https://github.com/opengeospatial/teamengine/tree/master/teamengine-web)] - GEH
+-   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-web](https://github.com/opengeospatial/teamengine/tree/master/teamengine-web)]
 
--   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-console](https://github.com/opengeospatial/teamengine/tree/master/teamengine-console)] - GEH
+-   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-console](https://github.com/opengeospatial/teamengine/tree/master/teamengine-console)]
 
--   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-tests](https://github.com/opengeospatial/teamengine/tree/master/teamengine-tests)] - GEH
+-   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-tests](https://github.com/opengeospatial/teamengine/tree/master/teamengine-tests)]
 
--   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-resources](https://github.com/opengeospatial/teamengine/tree/master/teamengine-resources)] - GEH
+-   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-resources](https://github.com/opengeospatial/teamengine/tree/master/teamengine-resources)]
 
--   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi](https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi)] - GEH
-
-
--   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-virtualization](https://github.com/opengeospatial/teamengine/tree/master/teamengine-virtualization)] - GEH
-
--   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi-ctl](https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi-ctl)] - GEH
+-   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi](https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi)]
 
 
--   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-realm](https://github.com/opengeospatial/teamengine/tree/master/teamengine-realm)] - GEH
+-   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-virtualization](https://github.com/opengeospatial/teamengine/tree/master/teamengine-virtualization)]
+
+-   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi-ctl](https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi-ctl)]
+
+
+-   :white_check_mark: :heavy_check_mark: [[https://github.com/opengeospatial/teamengine/tree/master/teamengine-realm](https://github.com/opengeospatial/teamengine/tree/master/teamengine-realm)]
 
 
 
@@ -55,10 +55,11 @@ Step 2: Manual Review
 
 We then carefully check java source file headers here, and explore git history to double check where files came from.
 
-* The initial version of TEAM Engine was by Northrop Grumman.
+* Multiple organisations have contributed code to the project.
 
 * The source code was previously available under a Mozilla licence. See the [early commits](https://github.com/opengeospatial/teamengine/commits/master?after=345506b1dca3c1b407a7136ffb3cafd21ccb6dca+1014&branch=master).
 
+* The source code is now published under an Apache 2.0 licence.
 
 Tools
 =============
