@@ -59,7 +59,7 @@ We then carefully check java source file headers here, and explore git history t
 
 * The source code was previously available under a Mozilla licence. See the [early commits](https://github.com/opengeospatial/teamengine/commits/master?after=345506b1dca3c1b407a7136ffb3cafd21ccb6dca+1014&branch=master).
 
-* The source code is now published under an Apache 2.0 licence.
+* The source code is now published under an [Apache 2.0 licence](https://github.com/opengeospatial/teamengine/blob/master/LICENSE.txt).
 
 Tools
 =============
