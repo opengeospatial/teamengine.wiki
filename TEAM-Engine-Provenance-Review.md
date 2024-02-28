@@ -61,6 +61,18 @@ We then carefully check java source file headers here, and explore git history t
 
 * The source code is now published under an [Apache 2.0 licence](https://github.com/opengeospatial/teamengine/blob/master/LICENSE.txt).
 
+Created list of copyright holders by using [this](https://github.com/search?q=repo%3Aopengeospatial%2Fteamengine%20copyright&type=code) search query.
+
+The list was created manually:
+
+* Alex Gorbatchev
+* Asir S Vedamuthu of WebMethods Inc.
+* Fabrizio Vitale jointly with the Institute of Methodologies for Environmental Analysis (IMAA) part of the Italian National Research Council (CNR)
+* Intecs SPA
+* Northrop Grumman Corporation
+* OGC
+* W3C (MIT, INRIA, Keio)
+
 Tools
 =============
 
