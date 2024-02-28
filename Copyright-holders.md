@@ -12,6 +12,7 @@ The following list contains organizations and individuals:
 
 * Alex Gorbatchev
 * Asir S Vedamuthu of WebMethods Inc.
+* C. Heazel (WiSC)
 * Fabrizio Vitale jointly with the Institute of Methodologies for Environmental Analysis (IMAA) part of the Italian National Research Council (CNR)
 * Intecs SPA
 * Northrop Grumman Corporation
