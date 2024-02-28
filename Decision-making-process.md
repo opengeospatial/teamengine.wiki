@@ -1,5 +1,6 @@
 Steering group of TEAM Engine:
 * The CITE Subcommittee (CITE SC) is steering our decisions and roadmap.
+  * More information about the CITE SC can be found [here](https://www.ogc.org/about-ogc/committees/sc/).
 * The CITE SC is meeting in every quarter of the year.
 * Every participant of the meeting can propose ideas/ improvements.
 * The results of each meeting is documented in the TEAM Engine wiki.
